@@ -1,0 +1,25 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJhaWJyb2xsZm91bmRyeS5jb20ifQ",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "AI B-Roll Foundry",
+    "homeUrl": "https://aibrollfoundry.com",
+    "iconUrl": "https://aibrollfoundry.com/icon.png",
+    "splashImageUrl": "https://aibrollfoundry.com/splash.png",
+    "splashBackgroundColor": "#0a1929",
+    "webhookUrl": "https://aibrollfoundry.com/api/webhook",
+    "subtitle": "AI-powered B-roll generation",
+    "description": "Create personalized AI characters and generate custom B-roll clips for social content on Base",
+    "primaryCategory": "social",
+    "tags": ["ai", "video", "content", "base", "farcaster"],
+    "heroImageUrl": "https://aibrollfoundry.com/hero.png",
+    "tagline": "Personalized AI characters & custom B-roll",
+    "ogTitle": "AI B-Roll Foundry",
+    "ogDescription": "Create personalized AI characters and generate custom B-roll clips",
+    "ogImageUrl": "https://aibrollfoundry.com/og.png"
+  }
+}
